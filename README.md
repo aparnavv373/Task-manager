@@ -1,4 +1,4 @@
-Task Manager
+## Task Manager
 A simple and responsive Task Manager web app built with React and Tailwind CSS. 
 It allows users to add, edit, delete, and filter tasks, with local storage support.
 
